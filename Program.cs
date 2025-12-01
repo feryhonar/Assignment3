@@ -1,11 +1,13 @@
-﻿class Program
+﻿namespace Assignment3;
+class Program
 {
     static void Main()
     {
         var random = new Random();
+
         int secret = random.Next(1, 10); // 1..100
         var guesses = new List<int>();
-        
+
         Console.WriteLine("Welcome to Guess the Number! I'm thinking of a number between 1 and 100...");
 
         while (true)
